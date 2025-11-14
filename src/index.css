@@ -1,0 +1,57 @@
+/* Import elegant serif + clean modern sans */
+@import url("https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700&family=Inter:wght@400;500;600;700&display=swap");
+
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", sans-serif;
+  --font-display: "Cinzel", serif;
+
+  /* Background + text */
+  --color-background: #f6f7f8; /* clean soft white */
+  --color-foreground: #1d1d1d; /* neutral black */
+
+  /* Cards */
+  --color-card: #ffffff;
+  --color-card-foreground: #1d1d1d;
+
+  /* Popover */
+  --color-popover: #ffffff;
+  --color-popover-foreground: #1d1d1d;
+
+  /* Brand colors (from logo) */
+  --color-primary: #cc1f1f; /* red highlight */
+  --color-primary-foreground: #ffffff;
+
+  --color-secondary: #a60000; /* deep crimson */
+  --color-secondary-foreground: #ffffff;
+
+  /* Supporting colors */
+  --color-accent: #2e3438; /* charcoal gray ring */
+  --color-accent-foreground: #ffffff;
+
+  /* Muted / subtle tones */
+  --color-muted: #d4d7da;
+  --color-muted-foreground: #4b4b4b;
+
+  /* Form + borders */
+  --color-border: #d4d7da;
+  --color-input: #d4d7da;
+  --color-ring: #cc1f1f;
+
+  /* Minimal rounded corners */
+  --radius: 0.35rem;
+}
+
+@layer base {
+  body {
+    @apply bg-background text-foreground font-sans antialiased;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    @apply font-display tracking-tight;
+  }
+}
